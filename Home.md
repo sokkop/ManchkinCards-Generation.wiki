@@ -20,4 +20,4 @@
 
 Если у вас возникли вопросы или проблемы  — свяжитесь с нами:
 
-> dovbush.olya@gmail.com
+> munchkingen@gmail.com
